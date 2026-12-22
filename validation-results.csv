@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16 of 16 rows match,16 of 16 rows match,PASS,evidence/simulation.log; output/truth-table.csv
+T02,Missing or empty input,rejected: M01: input_b is missing,rejected: M01: input_b is missing,PASS,evidence/run.log; synthetic/missing-input.csv
+T03,Constraint violation,rejected: V01: input_a=2 is not 0 or 1,rejected: V01: input_a=2 is not 0 or 1,PASS,evidence/run.log; synthetic/invalid-value.csv
